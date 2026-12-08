@@ -1,3 +1,13 @@
+"""Best AI Shorts formula entry: writes one text to /output/entry.txt.
+
+The formula has three locks, applied beat by beat to the example Short:
+  hook      - exact first two seconds: opening frame, spoken line, open loop
+  caption   - word-by-word style, font, colour highlights, placement
+  retention - second-by-second beat map with a re-hook and a payoff/loop-back
+
+Gate: the text must be 1-280 characters and not only whitespace.
+Output must be byte-identical on every run (no timestamps, no randomness).
+"""
 import os, hashlib
 
 TEXT = ("0-2s: alarm close-up, VO 'My wallet moved overnight.' Loop: what did it do? "
